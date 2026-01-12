@@ -1,0 +1,52 @@
+# Ignore virtual environment
+venv/
+env/
+.env
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore database credentials and sensitive files
+*.env
+.env.*
+*.pem
+*.key
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore compiled files
+*.pyc
+*.pyo
+
+# Ignore distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore data files (optional - remove if you want to include CSV data)
+comptroller_csvs/
+*.csv
+
+# Ignore temporary files
+*.tmp
+*.bak
